@@ -9,6 +9,9 @@ Unreleased
     Colorama is no longer a dependency and is not used. :issue:`2986` :pr:`3505`
 -   :class:`Argument` accepts a ``help`` parameter, and help output includes
     a ``Positional arguments`` section when argument help is available. :issue:`2983` :pr:`3473`
+-   Documented ``AliasedGroup.resolve_command`` example guards against ``cmd``
+    being ``None`` so shell completion of an unknown subcommand doesn't crash.
+    :issue:`2402`
 
 
 Version 8.4.2
